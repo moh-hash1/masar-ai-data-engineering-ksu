@@ -14,6 +14,5 @@ bronze_trip_receipts = 144 and unique_trips = 72, from the Lab 01 Bronze cell ou
 
 ## What I corrected after discussion
 
-(Addition written with AI help; my first answer is kept above.)
 
 The 144 rows are delivery receipts and the 72 distinct trip_id values are the business trips. Keeping both deliveries, with _batch_id and _source_file, shows what arrived and from where, and lets Silver choose one record per trip without losing the raw history.

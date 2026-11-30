@@ -23,6 +23,7 @@ Setup, Drive mount, source inspection, business key and Bronze cells of the Day 
 2. Observed: Bronze CSV columns are all strings, so dates and numbers still need typed parsing and checks.
 3. Observed (intentional replay): counting rows gives 144 although there are 72 trips.
 4. Hypothetical: a later delivery may contain a trip with an unknown driver (source check found 0 today).
+5. Hypothetical (added on Day 2): a later delivery may repeat a trip_id with a different fare. Without a revision rule the wrong version could be kept and totals would change.
 
 ## Business key
 trip_id: 72 distinct values in 72 source rows. driver_id identifies only 6 drivers, so it cannot identify a trip.

@@ -16,3 +16,13 @@
 
 ## Limits
 CSV was faster here. A tiny local sample cannot show cloud cost, production scale or a general speed ranking.
+
+## Cost comparison (separate from the timings above)
+Hypothetical TU model, not currency and not measured. Assumptions: 30 days, 24 available hours, 4 cores, 0.50 TU per core hour, 100 GiB at 0.20 TU per GiB month, 2 work hours and 0.25 startup hours per day, 30 TU monthly scheduling extra, 0 always-on extra.
+
+| Option | Compute hours | Total TU |
+|---|---|---|
+| Always-on | 720 | 1460 |
+| Scheduled | 67.5 | 185 |
+
+Scheduled is 1275 TU lower (about 87.3 percent). Break-even: 23.25 work hours per day. At 23.75 hours scheduled costs 1490 TU against 1460.

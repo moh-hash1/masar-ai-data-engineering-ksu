@@ -23,3 +23,10 @@ See ../BENCHMARKS.md. CSV was faster than Delta version 0 in this run.
 
 ## Decision and next step
 Scheduled compute suits the assumed 2 hour workload. Revisit if work approaches 23.25 hours per day or freshness needs require always-on.
+
+## Query plans (added on Day 2 from the saved Day 1 plans)
+Both plans: Scan, Project (cast fare_sar to decimal(12,2)), partial HashAggregate, Exchange SinglePartition, final HashAggregate, under AdaptiveSparkPlan.
+- Same in both: ReadSchema is struct<fare_sar:string>, so only fare_sar is requested.
+- CSV: Scan csv, Batched false, InMemoryFileIndex.
+- Delta v0: Scan parquet, Batched true, PreparedDeltaFileIndex.
+- isFinalPlan=false: this is the plan before adaptive execution finished. It does not show bytes read and does not explain the timing difference.
