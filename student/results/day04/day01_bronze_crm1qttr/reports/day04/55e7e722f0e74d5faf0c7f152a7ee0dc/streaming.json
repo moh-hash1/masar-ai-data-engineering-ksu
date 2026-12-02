@@ -1,0 +1,480 @@
+{
+  "artifacts": {
+    "events": {
+      "commits": [
+        {
+          "path": "mini_lakehouse/silver/gps_events_day04/55e7e722f0e74d5faf0c7f152a7ee0dc/_delta_log/00000000000000000000.json",
+          "sha256": "35fb4a7e377157d08da5a8f5c27549607dafff8c5abeecc4948c3f027ea74b10"
+        }
+      ],
+      "data_files": [
+        {
+          "path": "mini_lakehouse/silver/gps_events_day04/55e7e722f0e74d5faf0c7f152a7ee0dc/part-00000-342c4803-4416-4fa4-81d3-273888cfaede-c000.snappy.parquet",
+          "sha256": "ec84d4fe838ae5210c48fc2ea867850f94d27a898bfd3080b1375aad6e111af8"
+        }
+      ]
+    },
+    "raw": {
+      "commits": [
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/_delta_log/00000000000000000000.json",
+          "sha256": "d2b4e7db8914983583c63ba6acbde672d44507f0ec6996533ed582d4bd6d7261"
+        },
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/_delta_log/00000000000000000001.json",
+          "sha256": "7c924998bdfcb21353b226635c47431560e9ec9a333031793c731861e970e671"
+        },
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/_delta_log/00000000000000000002.json",
+          "sha256": "cb7f35b71fdb29bc7c704bd09f55c7e6a065fd1c540c37a51e03b6b717744439"
+        },
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/_delta_log/00000000000000000003.json",
+          "sha256": "6d3becbd9b592d3dadbc2b074a4ffbd31fd271e4734d318b41516d7d6a6b3bcc"
+        },
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/_delta_log/00000000000000000004.json",
+          "sha256": "3cb519854a9a2f8c7eadd45eb8969843658d385a998f3f592921e1cc52803060"
+        }
+      ],
+      "data_files": [
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/part-00000-014610d9-8eb8-4de2-992f-154759a42205-c000.snappy.parquet",
+          "sha256": "70434cd74b41e1764423bf665ca954e5d85a950d105faa619c6882494e2ebb8c"
+        },
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/part-00000-6ad4ae4d-d3c4-45dc-a029-0011ed3ecc48-c000.snappy.parquet",
+          "sha256": "ef8d89c3f193f21ff398f39dd900a6c2d27e76ceea90344cd072bc2249df0132"
+        },
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/part-00000-7aebaa7e-90a0-4977-9d52-28096ea6ec29-c000.snappy.parquet",
+          "sha256": "6f4b8fab9b4577f31c3a8e0837b04d24319ac84cdbdfb4aef8e5c32ad112813f"
+        },
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/part-00000-c68caff5-dd36-4cb6-baac-4d2d3e77a030-c000.snappy.parquet",
+          "sha256": "872e6618571dee8b7f703b984249e1d1f6f181c740e9b2b2da4148b4b9733eb7"
+        },
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/part-00000-c7d4219f-e9cd-454f-95d7-700887169562-c000.snappy.parquet",
+          "sha256": "0b7e0ce51044e1f8567252dac1a902517f8bcaaca69e283251dbd7620a7ca1a2"
+        },
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/part-00001-2148fa1d-c038-49bf-acbe-f8ae453cc080-c000.snappy.parquet",
+          "sha256": "9c0d484725f12eab6650cf5c3402f0b85a5d418f7fdd39090a869e4adabc19d6"
+        },
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/part-00001-395b7815-43c8-47a6-9404-bf01e9946c08-c000.snappy.parquet",
+          "sha256": "b625dbc2585de6789ba72da916b8651f696ffb8cc7323aed667475922ba23486"
+        },
+        {
+          "path": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc/part-00001-f95b8f92-551a-4760-a30a-c1a7b01fb1c9-c000.snappy.parquet",
+          "sha256": "8f35a4dc939b326aca523a3b20c7a9a34c23111bd621ebc0137d23aa6842038f"
+        }
+      ]
+    }
+  },
+  "checks": {
+    "actual_checkpoint_files_present": true,
+    "all_events_link_to_trusted_trips": true,
+    "checkpoint_same_for_all_phases": true,
+    "event_content_matches_source": true,
+    "late_event_retained": true,
+    "phase_event_counts": true,
+    "phase_transport_counts": true,
+    "producer_consumer_offsets_reconcile": true,
+    "restart_new_execution_ids": true,
+    "restart_same_query_identity": true,
+    "source_json_text_preserved": true,
+    "transport_keys_always_unique": true,
+    "unique_events_delta_readback": true
+  },
+  "dataset_manifest_sha256": "20a7e45bed2980b9394c10e8532da3b9f40f614366bb2df26a88610253e768e3",
+  "engine_executed": true,
+  "event_table": "mini_lakehouse/silver/gps_events_day04/55e7e722f0e74d5faf0c7f152a7ee0dc",
+  "kafka_executed": true,
+  "not_proven": [
+    "crash recovery stress",
+    "broker failover",
+    "distributed deployment",
+    "watermark execution"
+  ],
+  "phases": [
+    {
+      "business_event_digest": "e28fad43b3399ac26960a6f10ee08deeb6e040fe71f245208ad4099801e213b5",
+      "checkpoint": "checkpoints/day04/gps_55e7e722f0e74d5faf0c7f152a7ee0dc",
+      "phase": "base",
+      "progress": [
+        {
+          "batchId": 0,
+          "durationMs": {
+            "addBatch": 3746,
+            "commitOffsets": 271,
+            "getBatch": 38,
+            "latestOffset": 1038,
+            "queryPlanning": 107,
+            "triggerExecution": 5329,
+            "walCommit": 89
+          },
+          "id": "3067f245-d62a-4d7a-a580-6a836274fcf2",
+          "inputRowsPerSecond": 0.0,
+          "name": "masar_gps_55e7e722f0e74d5faf0c7f152a7ee0dc",
+          "numInputRows": 72,
+          "processedRowsPerSecond": 13.508442776735459,
+          "runId": "604a8f0f-b8ea-4448-ba1b-154f48ad30a3",
+          "sink": {
+            "description": "DeltaSink[/content/masar-resume-day04-0u4yfmxe/outputs/day01_bronze_crm1qttr/mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc]",
+            "numOutputRows": -1
+          },
+          "sources": [
+            {
+              "description": "KafkaV2[Subscribe[masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc]]",
+              "endOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 36,
+                  "1": 36
+                }
+              },
+              "inputRowsPerSecond": 0.0,
+              "latestOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 108,
+                  "1": 108
+                }
+              },
+              "metrics": {
+                "avgOffsetsBehindLatest": "72.0",
+                "maxOffsetsBehindLatest": "72",
+                "minOffsetsBehindLatest": "72"
+              },
+              "numInputRows": 72,
+              "processedRowsPerSecond": 13.508442776735459,
+              "startOffset": null
+            }
+          ],
+          "stateOperators": [],
+          "timestamp": "2026-12-02T15:17:10.922Z"
+        },
+        {
+          "batchId": 1,
+          "durationMs": {
+            "addBatch": 3706,
+            "commitOffsets": 118,
+            "getBatch": 2,
+            "latestOffset": 6,
+            "queryPlanning": 111,
+            "triggerExecution": 4117,
+            "walCommit": 161
+          },
+          "id": "3067f245-d62a-4d7a-a580-6a836274fcf2",
+          "inputRowsPerSecond": 13.375441203789709,
+          "name": "masar_gps_55e7e722f0e74d5faf0c7f152a7ee0dc",
+          "numInputRows": 72,
+          "processedRowsPerSecond": 17.48846247267428,
+          "runId": "604a8f0f-b8ea-4448-ba1b-154f48ad30a3",
+          "sink": {
+            "description": "DeltaSink[/content/masar-resume-day04-0u4yfmxe/outputs/day01_bronze_crm1qttr/mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc]",
+            "numOutputRows": -1
+          },
+          "sources": [
+            {
+              "description": "KafkaV2[Subscribe[masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc]]",
+              "endOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 72,
+                  "1": 72
+                }
+              },
+              "inputRowsPerSecond": 13.375441203789709,
+              "latestOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 108,
+                  "1": 108
+                }
+              },
+              "metrics": {
+                "avgOffsetsBehindLatest": "36.0",
+                "maxOffsetsBehindLatest": "36",
+                "minOffsetsBehindLatest": "36"
+              },
+              "numInputRows": 72,
+              "processedRowsPerSecond": 17.48846247267428,
+              "startOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 36,
+                  "1": 36
+                }
+              }
+            }
+          ],
+          "stateOperators": [],
+          "timestamp": "2026-12-02T15:17:16.305Z"
+        },
+        {
+          "batchId": 2,
+          "durationMs": {
+            "addBatch": 1888,
+            "commitOffsets": 55,
+            "getBatch": 1,
+            "latestOffset": 2,
+            "queryPlanning": 44,
+            "triggerExecution": 2050,
+            "walCommit": 58
+          },
+          "id": "3067f245-d62a-4d7a-a580-6a836274fcf2",
+          "inputRowsPerSecond": 17.484215638659542,
+          "name": "masar_gps_55e7e722f0e74d5faf0c7f152a7ee0dc",
+          "numInputRows": 72,
+          "processedRowsPerSecond": 35.1219512195122,
+          "runId": "604a8f0f-b8ea-4448-ba1b-154f48ad30a3",
+          "sink": {
+            "description": "DeltaSink[/content/masar-resume-day04-0u4yfmxe/outputs/day01_bronze_crm1qttr/mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc]",
+            "numOutputRows": -1
+          },
+          "sources": [
+            {
+              "description": "KafkaV2[Subscribe[masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc]]",
+              "endOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 108,
+                  "1": 108
+                }
+              },
+              "inputRowsPerSecond": 17.484215638659542,
+              "latestOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 108,
+                  "1": 108
+                }
+              },
+              "metrics": {
+                "avgOffsetsBehindLatest": "0.0",
+                "maxOffsetsBehindLatest": "0",
+                "minOffsetsBehindLatest": "0"
+              },
+              "numInputRows": 72,
+              "processedRowsPerSecond": 35.1219512195122,
+              "startOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 72,
+                  "1": 72
+                }
+              }
+            }
+          ],
+          "stateOperators": [],
+          "timestamp": "2026-12-02T15:17:20.423Z"
+        }
+      ],
+      "query_id": "3067f245-d62a-4d7a-a580-6a836274fcf2",
+      "query_run_id": "604a8f0f-b8ea-4448-ba1b-154f48ad30a3",
+      "target": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc",
+      "transport_rows": 216,
+      "unique_event_ids": 216,
+      "unique_transport_keys": 216
+    },
+    {
+      "business_event_digest": "e28fad43b3399ac26960a6f10ee08deeb6e040fe71f245208ad4099801e213b5",
+      "checkpoint": "checkpoints/day04/gps_55e7e722f0e74d5faf0c7f152a7ee0dc",
+      "phase": "restart",
+      "progress": [
+        {
+          "batchId": 3,
+          "durationMs": {
+            "latestOffset": 35,
+            "triggerExecution": 50
+          },
+          "id": "3067f245-d62a-4d7a-a580-6a836274fcf2",
+          "inputRowsPerSecond": 0.0,
+          "name": "masar_gps_55e7e722f0e74d5faf0c7f152a7ee0dc",
+          "numInputRows": 0,
+          "processedRowsPerSecond": 0.0,
+          "runId": "e541d7b6-9bb3-4d4f-a3f5-4864983bbbee",
+          "sink": {
+            "description": "DeltaSink[/content/masar-resume-day04-0u4yfmxe/outputs/day01_bronze_crm1qttr/mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc]",
+            "numOutputRows": -1
+          },
+          "sources": [
+            {
+              "description": "KafkaV2[Subscribe[masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc]]",
+              "endOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 108,
+                  "1": 108
+                }
+              },
+              "inputRowsPerSecond": 0.0,
+              "latestOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 108,
+                  "1": 108
+                }
+              },
+              "metrics": {
+                "avgOffsetsBehindLatest": "0.0",
+                "maxOffsetsBehindLatest": "0",
+                "minOffsetsBehindLatest": "0"
+              },
+              "numInputRows": 0,
+              "processedRowsPerSecond": 0.0,
+              "startOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 108,
+                  "1": 108
+                }
+              }
+            }
+          ],
+          "stateOperators": [],
+          "timestamp": "2026-12-02T15:17:26.353Z"
+        }
+      ],
+      "query_id": "3067f245-d62a-4d7a-a580-6a836274fcf2",
+      "query_run_id": "e541d7b6-9bb3-4d4f-a3f5-4864983bbbee",
+      "target": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc",
+      "transport_rows": 216,
+      "unique_event_ids": 216,
+      "unique_transport_keys": 216
+    },
+    {
+      "business_event_digest": "e28fad43b3399ac26960a6f10ee08deeb6e040fe71f245208ad4099801e213b5",
+      "checkpoint": "checkpoints/day04/gps_55e7e722f0e74d5faf0c7f152a7ee0dc",
+      "phase": "replay",
+      "progress": [
+        {
+          "batchId": 3,
+          "durationMs": {
+            "addBatch": 1193,
+            "commitOffsets": 49,
+            "getBatch": 1,
+            "latestOffset": 28,
+            "queryPlanning": 49,
+            "triggerExecution": 1393,
+            "walCommit": 62
+          },
+          "id": "3067f245-d62a-4d7a-a580-6a836274fcf2",
+          "inputRowsPerSecond": 0.0,
+          "name": "masar_gps_55e7e722f0e74d5faf0c7f152a7ee0dc",
+          "numInputRows": 2,
+          "processedRowsPerSecond": 1.4357501794687724,
+          "runId": "ac011fd5-7419-4013-9f33-1a18dbe487e7",
+          "sink": {
+            "description": "DeltaSink[/content/masar-resume-day04-0u4yfmxe/outputs/day01_bronze_crm1qttr/mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc]",
+            "numOutputRows": -1
+          },
+          "sources": [
+            {
+              "description": "KafkaV2[Subscribe[masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc]]",
+              "endOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 110,
+                  "1": 108
+                }
+              },
+              "inputRowsPerSecond": 0.0,
+              "latestOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 110,
+                  "1": 108
+                }
+              },
+              "metrics": {
+                "avgOffsetsBehindLatest": "0.0",
+                "maxOffsetsBehindLatest": "0",
+                "minOffsetsBehindLatest": "0"
+              },
+              "numInputRows": 2,
+              "processedRowsPerSecond": 1.4357501794687724,
+              "startOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 108,
+                  "1": 108
+                }
+              }
+            }
+          ],
+          "stateOperators": [],
+          "timestamp": "2026-12-02T15:17:28.191Z"
+        }
+      ],
+      "query_id": "3067f245-d62a-4d7a-a580-6a836274fcf2",
+      "query_run_id": "ac011fd5-7419-4013-9f33-1a18dbe487e7",
+      "target": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc",
+      "transport_rows": 218,
+      "unique_event_ids": 216,
+      "unique_transport_keys": 218
+    },
+    {
+      "business_event_digest": "9ef816903d7f1577b5fa33f55dca3fa3e2e0849501f351e53cee98658549db81",
+      "checkpoint": "checkpoints/day04/gps_55e7e722f0e74d5faf0c7f152a7ee0dc",
+      "phase": "late",
+      "progress": [
+        {
+          "batchId": 4,
+          "durationMs": {
+            "addBatch": 1458,
+            "commitOffsets": 51,
+            "getBatch": 1,
+            "latestOffset": 51,
+            "queryPlanning": 69,
+            "triggerExecution": 1780,
+            "walCommit": 137
+          },
+          "id": "3067f245-d62a-4d7a-a580-6a836274fcf2",
+          "inputRowsPerSecond": 0.0,
+          "name": "masar_gps_55e7e722f0e74d5faf0c7f152a7ee0dc",
+          "numInputRows": 1,
+          "processedRowsPerSecond": 0.5617977528089888,
+          "runId": "2d248171-58b7-4b93-a896-c3b96b1fd0cb",
+          "sink": {
+            "description": "DeltaSink[/content/masar-resume-day04-0u4yfmxe/outputs/day01_bronze_crm1qttr/mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc]",
+            "numOutputRows": -1
+          },
+          "sources": [
+            {
+              "description": "KafkaV2[Subscribe[masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc]]",
+              "endOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 111,
+                  "1": 108
+                }
+              },
+              "inputRowsPerSecond": 0.0,
+              "latestOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 111,
+                  "1": 108
+                }
+              },
+              "metrics": {
+                "avgOffsetsBehindLatest": "0.0",
+                "maxOffsetsBehindLatest": "0",
+                "minOffsetsBehindLatest": "0"
+              },
+              "numInputRows": 1,
+              "processedRowsPerSecond": 0.5617977528089888,
+              "startOffset": {
+                "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc": {
+                  "0": 110,
+                  "1": 108
+                }
+              }
+            }
+          ],
+          "stateOperators": [],
+          "timestamp": "2026-12-02T15:17:34.386Z"
+        }
+      ],
+      "query_id": "3067f245-d62a-4d7a-a580-6a836274fcf2",
+      "query_run_id": "2d248171-58b7-4b93-a896-c3b96b1fd0cb",
+      "target": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc",
+      "transport_rows": 219,
+      "unique_event_ids": 217,
+      "unique_transport_keys": 219
+    }
+  ],
+  "raw_table": "mini_lakehouse/bronze/gps_stream/55e7e722f0e74d5faf0c7f152a7ee0dc",
+  "run_id": "55e7e722f0e74d5faf0c7f152a7ee0dc",
+  "scope": "DAY04_NATIVE_STREAMING",
+  "spark_version": "3.5.8",
+  "topic": "masar-day04-55e7e722f0e74d5faf0c7f152a7ee0dc"
+}
