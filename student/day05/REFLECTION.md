@@ -6,7 +6,7 @@ Your BI fact table has 75 rows, while the AI feature table has three. Does this 
 
 ## My first answer
 
-No. The two tables have different levels of granularity. Each row in the BI fact table represents one trip, while each row in the AI feature table summarizes trips for one city at the same decision cutoff. That is why the feature table has fewer rows. The difference does not mean that any trips were lost.
+لا، ما ضاعت أي رحلة. جدول الـBI يأخذ كل رحلة في صف مستقل، فعندنا 75 صف. أما جدول الـAI فيأخذ كل مدينة في صف واحد، ويحسب لها متوسط مدة رحلاتها السابقة، فصار 3 صفوف لأنه يتكلم عن المدن لا عن الرحلات. الفرق بسبب التلخيص، وليس لأن 72 رحلة ضاعت.
 
 ## Evidence from my run
 
@@ -14,4 +14,4 @@ Lab 08, reports/day05_serving_latest.json: 75 trips, 3 feature rows and 3 unobse
 
 ## What I corrected after discussion
 
-[Add a correction if needed, keeping your first answer.]
+No correction added.

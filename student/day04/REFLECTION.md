@@ -14,4 +14,4 @@ A candidate contains 82 rows and fails validation because seven rows are invalid
 
 ## What I corrected after discussion
 
-[Add a correction if needed, keeping your first answer.]
+No correction added.

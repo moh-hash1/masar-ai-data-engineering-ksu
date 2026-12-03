@@ -14,4 +14,4 @@ After the replay of revision 2 (Lab 04a, report day03_transactions.json, after_r
 
 ## What I corrected after discussion
 
-[Add a correction if needed, keeping your first answer.]
+No correction added.
